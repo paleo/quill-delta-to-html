@@ -11,7 +11,7 @@ You can try a live demo of the conversion by opening the `demo-browser.html` fil
 
 
 
-## Quickstart ## 
+## Quickstart ##
 
 Installation
 ```
